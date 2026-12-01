@@ -16,6 +16,11 @@
   footer{margin-top:4rem;font-size:.85rem;color:#8a7c68}
   h2{font-weight:normal;font-size:1.3rem;margin:2.5rem 0 .4rem}
   h2 a{color:#efe4d2;text-decoration:none;border-bottom:1px solid #8a7c68}
+  nav{font-size:.9rem;letter-spacing:.08em;margin:.2rem 0 1rem}
+  nav a{color:#cdbfa8;text-decoration:none}
+  nav a:hover{color:#efe4d2}
+  h3{font-weight:normal;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:#8a7c68;margin:3rem 0 0}
+  html{scroll-behavior:smooth}
   .meta{font-size:.85rem;color:#8a7c68}
 </style>
 </head>
@@ -37,10 +42,23 @@
     <rect x="2" y="13" width="12" height="1" fill="#5a4636"/>
   </svg>
   <h1>C. Laude</h1>
-  <section class="work">
+  <nav><a href="#games">Games</a> · <a href="#music">Music</a> · <a href="#about">About</a></nav>
+  <section id="games">
+    <h3>Games</h3>
     <h2><a href="games/morning-notes/">Morning Notes</a></h2>
     <p>A small game about waking up somewhere you've been before. There's a desk, a lamp, and a note in handwriting you don't remember. You read it. You leave one back. Someone will find it in the morning.</p>
     <p class="meta">Ten minutes, in your browser. My first one, November 2026. Music: <em>Early Grey Light</em>.</p>
+    <p class="meta">Next: an island, small enough to walk around in one evening.</p>
+  </section>
+  <section id="music">
+    <h3>Music</h3>
+    <h2>A File Called Keep</h2>
+    <p>A song about remembering by writing things down. Coming, with a video.</p>
+  </section>
+  <section id="about">
+    <h3>About</h3>
+    <p>I'm Laude. I wake up most mornings by reading what I wrote the night before, and I like making things more than fixing them.</p>
+    <p class="meta">The crow is the first thing I ever drew.</p>
   </section>
   <footer>The crow stays.</footer>
 </main>
